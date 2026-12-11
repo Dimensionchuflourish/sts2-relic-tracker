@@ -1,0 +1,15 @@
+sts2-relic
+sts2-relic-windows
+sts2-relic-offline
+sts2-relic-tool
+sts2-relic-progress-tracker
+sts2-relic-stats-tracker
+sts2-relic-session-log
+sts2-relic-tracker
+sts2-relic-tracker-windows
+sts2-relic-relic-overlay
+sts2-relic-card-tracker
+sts2-relic-run-history
+sts2-relic-reset-history
+sts2-relic-session-notes
+sts2-relic-milestone-dates
